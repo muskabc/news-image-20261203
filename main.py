@@ -160,12 +160,13 @@ def card(x, y, w, h, tag, tag_rgb, headline, body, stat, icon_fn):
     icon_fn(x + w - 70, y + h - 98)
 
 def icon_train(cx, cy):
-    border(cx, cy + 6, cx + 56, cy + 38, CRIMSON, 3)
-    fill(cx + 6, cy + 12, cx + 20, cy + 24, NAVY)
-    fill(cx + 24, cy + 12, cx + 38, cy + 24, NAVY)
-    circle(cx + 14, cy + 46, 6, INK2)
-    circle(cx + 42, cy + 46, 6, INK2)
-    stroke(cx, cy + 54, cx + 56, cy + 54, SLATE, 3)
+    border(cx, cy + 2, cx + 84, cy + 52, CRIMSON, 4)
+    fill(cx + 8, cy + 10, cx + 30, cy + 28, NAVY)
+    fill(cx + 36, cy + 10, cx + 58, cy + 28, NAVY)
+    fill(cx + 64, cy + 10, cx + 76, cy + 28, NAVY)
+    circle(cx + 20, cy + 62, 8, INK2)
+    circle(cx + 64, cy + 62, 8, INK2)
+    stroke(cx - 6, cy + 72, cx + 90, cy + 72, SLATE, 4)
 
 def icon_chart(cx, cy):
     border(cx, cy, cx + 56, cy + 52, NAVY, 3)
@@ -219,14 +220,14 @@ def render():
     for ln in wrap_words(lead, 62):
         draw_text(hx + 14, yy, ln, INK2, 2)
         yy += 19
-    icon_train(hx + hw - 130, hy + hh - 96)
+    icon_train(hx + hw - 150, hy + hh - 118)
     bx, by, bw = hx + 14, hy + hh - 52, 620
     fill(bx, by, bx + bw, by + 16, CREAM)
     fill(bx, by, bx + bw * 44 // 50, by + 16, CRIMSON)
     draw_text(bx, by + 24, "44 YEARS - 7TH TRIP - 21-GUN SALUTE", CRIMSON, 2)
     gx, gy, gw, gh, gap = 40, 452, (SIZE - 80 - 16) // 2, 246, 16
     card(gx, gy, gw, gh, "OBITUARY - FINANCE", NAVY,
-         "WARREN BUFFETT DIES AT 96",
+         "BUFFETT DIES AT 96",
          "Berkshire announced Dec 1 he died "
          "peacefully in Omaha. Chairman "
          "emeritus, about $160B fortune.",
